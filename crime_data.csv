@@ -1,0 +1,1225 @@
+City,Year,Crime_Category,Cases,Source
+Ahmedabad,2018,Crimes Against Children,1713,Existing dataset
+Ahmedabad,2018,Crimes Against Women,4584,Existing dataset
+Ahmedabad,2018,Cybercrime,2527,Existing dataset
+Ahmedabad,2018,Economic Offences,4023,Existing dataset
+Ahmedabad,2018,IPC Crimes,26282,Existing dataset
+Ahmedabad,2018,Murder,205,Existing dataset
+Ahmedabad,2018,Property Crimes,14920,Existing dataset
+Ahmedabad,2018,SLL Crimes,23437,Existing dataset
+Ahmedabad,2018,Violent Crimes,3125,Existing dataset
+Bengaluru,2018,Crimes Against Children,2547,Existing dataset
+Bengaluru,2018,Crimes Against Women,7507,Existing dataset
+Bengaluru,2018,Cybercrime,4388,Existing dataset
+Bengaluru,2018,Economic Offences,6384,Existing dataset
+Bengaluru,2018,IPC Crimes,48096,Existing dataset
+Bengaluru,2018,Murder,384,Existing dataset
+Bengaluru,2018,Property Crimes,28044,Existing dataset
+Bengaluru,2018,SLL Crimes,43124,Existing dataset
+Bengaluru,2018,Violent Crimes,4509,Existing dataset
+Chennai,2018,Crimes Against Children,1904,Existing dataset
+Chennai,2018,Crimes Against Women,6621,Existing dataset
+Chennai,2018,Cybercrime,2689,Existing dataset
+Chennai,2018,Economic Offences,5117,Existing dataset
+Chennai,2018,IPC Crimes,35661,Existing dataset
+Chennai,2018,Murder,255,Existing dataset
+Chennai,2018,Property Crimes,21834,Existing dataset
+Chennai,2018,SLL Crimes,26334,Existing dataset
+Chennai,2018,Violent Crimes,4098,Existing dataset
+Coimbatore,2018,Crimes Against Children,513,Existing dataset
+Coimbatore,2018,Crimes Against Women,1638,Existing dataset
+Coimbatore,2018,Cybercrime,727,Existing dataset
+Coimbatore,2018,Economic Offences,1233,Existing dataset
+Coimbatore,2018,IPC Crimes,8672,Existing dataset
+Coimbatore,2018,Murder,79,Existing dataset
+Coimbatore,2018,Property Crimes,4949,Existing dataset
+Coimbatore,2018,SLL Crimes,7312,Existing dataset
+Coimbatore,2018,Violent Crimes,791,Existing dataset
+Delhi,2018,Crimes Against Children,6792,Existing dataset
+Delhi,2018,Crimes Against Women,20464,Existing dataset
+Delhi,2018,Cybercrime,8291,Existing dataset
+Delhi,2018,Economic Offences,13224,Existing dataset
+Delhi,2018,IPC Crimes,112417,Existing dataset
+Delhi,2018,Murder,994,Existing dataset
+Delhi,2018,Property Crimes,70944,Existing dataset
+Delhi,2018,SLL Crimes,83898,Existing dataset
+Delhi,2018,Violent Crimes,13185,Existing dataset
+Ghaziabad,2018,Crimes Against Children,921,Existing dataset
+Ghaziabad,2018,Crimes Against Women,3122,Existing dataset
+Ghaziabad,2018,Cybercrime,1383,Existing dataset
+Ghaziabad,2018,Economic Offences,1971,Existing dataset
+Ghaziabad,2018,IPC Crimes,16741,Existing dataset
+Ghaziabad,2018,Murder,126,Existing dataset
+Ghaziabad,2018,Property Crimes,8960,Existing dataset
+Ghaziabad,2018,SLL Crimes,16286,Existing dataset
+Ghaziabad,2018,Violent Crimes,1655,Existing dataset
+Hyderabad,2018,Crimes Against Children,1582,Existing dataset
+Hyderabad,2018,Crimes Against Women,5878,Existing dataset
+Hyderabad,2018,Cybercrime,2544,Existing dataset
+Hyderabad,2018,Economic Offences,4541,Existing dataset
+Hyderabad,2018,IPC Crimes,34385,Existing dataset
+Hyderabad,2018,Murder,272,Existing dataset
+Hyderabad,2018,Property Crimes,15863,Existing dataset
+Hyderabad,2018,SLL Crimes,26851,Existing dataset
+Hyderabad,2018,Violent Crimes,3446,Existing dataset
+Indore,2018,Crimes Against Children,687,Existing dataset
+Indore,2018,Crimes Against Women,2296,Existing dataset
+Indore,2018,Cybercrime,1133,Existing dataset
+Indore,2018,Economic Offences,1674,Existing dataset
+Indore,2018,IPC Crimes,13699,Existing dataset
+Indore,2018,Murder,132,Existing dataset
+Indore,2018,Property Crimes,8662,Existing dataset
+Indore,2018,SLL Crimes,13594,Existing dataset
+Indore,2018,Violent Crimes,1583,Existing dataset
+Jaipur,2018,Crimes Against Children,1349,Existing dataset
+Jaipur,2018,Crimes Against Women,3632,Existing dataset
+Jaipur,2018,Cybercrime,1777,Existing dataset
+Jaipur,2018,Economic Offences,2509,Existing dataset
+Jaipur,2018,IPC Crimes,20789,Existing dataset
+Jaipur,2018,Murder,169,Existing dataset
+Jaipur,2018,Property Crimes,12559,Existing dataset
+Jaipur,2018,SLL Crimes,18331,Existing dataset
+Jaipur,2018,Violent Crimes,2504,Existing dataset
+Kanpur,2018,Crimes Against Children,805,Existing dataset
+Kanpur,2018,Crimes Against Women,2667,Existing dataset
+Kanpur,2018,Cybercrime,1517,Existing dataset
+Kanpur,2018,Economic Offences,1985,Existing dataset
+Kanpur,2018,IPC Crimes,14475,Existing dataset
+Kanpur,2018,Murder,135,Existing dataset
+Kanpur,2018,Property Crimes,9850,Existing dataset
+Kanpur,2018,SLL Crimes,11406,Existing dataset
+Kanpur,2018,Violent Crimes,1532,Existing dataset
+Kochi,2018,Crimes Against Children,556,Existing dataset
+Kochi,2018,Crimes Against Women,1953,Existing dataset
+Kochi,2018,Cybercrime,925,Existing dataset
+Kochi,2018,Economic Offences,1654,Existing dataset
+Kochi,2018,IPC Crimes,12104,Existing dataset
+Kochi,2018,Murder,99,Existing dataset
+Kochi,2018,Property Crimes,6960,Existing dataset
+Kochi,2018,SLL Crimes,10956,Existing dataset
+Kochi,2018,Violent Crimes,1059,Existing dataset
+Kolkata,2018,Crimes Against Children,2022,Existing dataset
+Kolkata,2018,Crimes Against Women,6590,Existing dataset
+Kolkata,2018,Cybercrime,2790,Existing dataset
+Kolkata,2018,Economic Offences,4690,Existing dataset
+Kolkata,2018,IPC Crimes,33129,Existing dataset
+Kolkata,2018,Murder,256,Existing dataset
+Kolkata,2018,Property Crimes,21324,Existing dataset
+Kolkata,2018,SLL Crimes,29412,Existing dataset
+Kolkata,2018,Violent Crimes,4155,Existing dataset
+Kozhikode,2018,Crimes Against Children,400,Existing dataset
+Kozhikode,2018,Crimes Against Women,1161,Existing dataset
+Kozhikode,2018,Cybercrime,542,Existing dataset
+Kozhikode,2018,Economic Offences,1011,Existing dataset
+Kozhikode,2018,IPC Crimes,8333,Existing dataset
+Kozhikode,2018,Murder,68,Existing dataset
+Kozhikode,2018,Property Crimes,4451,Existing dataset
+Kozhikode,2018,SLL Crimes,5637,Existing dataset
+Kozhikode,2018,Violent Crimes,739,Existing dataset
+Lucknow,2018,Crimes Against Children,1052,Existing dataset
+Lucknow,2018,Crimes Against Women,3505,Existing dataset
+Lucknow,2018,Cybercrime,1690,Existing dataset
+Lucknow,2018,Economic Offences,2361,Existing dataset
+Lucknow,2018,IPC Crimes,16578,Existing dataset
+Lucknow,2018,Murder,161,Existing dataset
+Lucknow,2018,Property Crimes,9316,Existing dataset
+Lucknow,2018,SLL Crimes,14777,Existing dataset
+Lucknow,2018,Violent Crimes,2031,Existing dataset
+Mumbai,2018,Crimes Against Children,3015,Existing dataset
+Mumbai,2018,Crimes Against Women,10994,Existing dataset
+Mumbai,2018,Cybercrime,4163,Existing dataset
+Mumbai,2018,Economic Offences,8016,Existing dataset
+Mumbai,2018,IPC Crimes,68045,Existing dataset
+Mumbai,2018,Murder,541,Existing dataset
+Mumbai,2018,Property Crimes,35635,Existing dataset
+Mumbai,2018,SLL Crimes,42033,Existing dataset
+Mumbai,2018,Violent Crimes,5135,Existing dataset
+Nagpur,2018,Crimes Against Children,639,Existing dataset
+Nagpur,2018,Crimes Against Women,2429,Existing dataset
+Nagpur,2018,Cybercrime,1071,Existing dataset
+Nagpur,2018,Economic Offences,1644,Existing dataset
+Nagpur,2018,IPC Crimes,12548,Existing dataset
+Nagpur,2018,Murder,94,Existing dataset
+Nagpur,2018,Property Crimes,7762,Existing dataset
+Nagpur,2018,SLL Crimes,12006,Existing dataset
+Nagpur,2018,Violent Crimes,1344,Existing dataset
+Patna,2018,Crimes Against Children,655,Existing dataset
+Patna,2018,Crimes Against Women,2405,Existing dataset
+Patna,2018,Cybercrime,1018,Existing dataset
+Patna,2018,Economic Offences,1860,Existing dataset
+Patna,2018,IPC Crimes,14107,Existing dataset
+Patna,2018,Murder,98,Existing dataset
+Patna,2018,Property Crimes,7284,Existing dataset
+Patna,2018,SLL Crimes,10599,Existing dataset
+Patna,2018,Violent Crimes,1318,Existing dataset
+Pune,2018,Crimes Against Children,1478,Existing dataset
+Pune,2018,Crimes Against Women,4281,Existing dataset
+Pune,2018,Cybercrime,1985,Existing dataset
+Pune,2018,Economic Offences,2968,Existing dataset
+Pune,2018,IPC Crimes,23525,Existing dataset
+Pune,2018,Murder,191,Existing dataset
+Pune,2018,Property Crimes,13210,Existing dataset
+Pune,2018,SLL Crimes,22449,Existing dataset
+Pune,2018,Violent Crimes,2714,Existing dataset
+Surat,2018,Crimes Against Children,1031,Existing dataset
+Surat,2018,Crimes Against Women,3049,Existing dataset
+Surat,2018,Cybercrime,1765,Existing dataset
+Surat,2018,Economic Offences,2303,Existing dataset
+Surat,2018,IPC Crimes,18683,Existing dataset
+Surat,2018,Murder,188,Existing dataset
+Surat,2018,Property Crimes,12408,Existing dataset
+Surat,2018,SLL Crimes,18994,Existing dataset
+Surat,2018,Violent Crimes,1929,Existing dataset
+Ahmedabad,2019,Crimes Against Children,1509,Existing dataset
+Ahmedabad,2019,Crimes Against Women,5679,Existing dataset
+Ahmedabad,2019,Cybercrime,2194,Existing dataset
+Ahmedabad,2019,Economic Offences,3666,Existing dataset
+Ahmedabad,2019,IPC Crimes,30484,Existing dataset
+Ahmedabad,2019,Murder,247,Existing dataset
+Ahmedabad,2019,Property Crimes,18060,Existing dataset
+Ahmedabad,2019,SLL Crimes,24713,Existing dataset
+Ahmedabad,2019,Violent Crimes,3186,Existing dataset
+Bengaluru,2019,Crimes Against Children,2826,Existing dataset
+Bengaluru,2019,Crimes Against Women,8003,Existing dataset
+Bengaluru,2019,Cybercrime,4157,Existing dataset
+Bengaluru,2019,Economic Offences,7262,Existing dataset
+Bengaluru,2019,IPC Crimes,50482,Existing dataset
+Bengaluru,2019,Murder,459,Existing dataset
+Bengaluru,2019,Property Crimes,33349,Existing dataset
+Bengaluru,2019,SLL Crimes,39620,Existing dataset
+Bengaluru,2019,Violent Crimes,5835,Existing dataset
+Chennai,2019,Crimes Against Children,2344,Existing dataset
+Chennai,2019,Crimes Against Women,6012,Existing dataset
+Chennai,2019,Cybercrime,3066,Existing dataset
+Chennai,2019,Economic Offences,5187,Existing dataset
+Chennai,2019,IPC Crimes,39588,Existing dataset
+Chennai,2019,Murder,304,Existing dataset
+Chennai,2019,Property Crimes,19418,Existing dataset
+Chennai,2019,SLL Crimes,26993,Existing dataset
+Chennai,2019,Violent Crimes,3839,Existing dataset
+Coimbatore,2019,Crimes Against Children,551,Existing dataset
+Coimbatore,2019,Crimes Against Women,1759,Existing dataset
+Coimbatore,2019,Cybercrime,673,Existing dataset
+Coimbatore,2019,Economic Offences,1118,Existing dataset
+Coimbatore,2019,IPC Crimes,8556,Existing dataset
+Coimbatore,2019,Murder,82,Existing dataset
+Coimbatore,2019,Property Crimes,5694,Existing dataset
+Coimbatore,2019,SLL Crimes,7265,Existing dataset
+Coimbatore,2019,Violent Crimes,1076,Existing dataset
+Delhi,2019,Crimes Against Children,7223,Existing dataset
+Delhi,2019,Crimes Against Women,19334,Existing dataset
+Delhi,2019,Cybercrime,9849,Existing dataset
+Delhi,2019,Economic Offences,14630,Existing dataset
+Delhi,2019,IPC Crimes,141921,Existing dataset
+Delhi,2019,Murder,962,Existing dataset
+Delhi,2019,Property Crimes,76250,Existing dataset
+Delhi,2019,SLL Crimes,114678,Existing dataset
+Delhi,2019,Violent Crimes,10827,Existing dataset
+Ghaziabad,2019,Crimes Against Children,1138,Existing dataset
+Ghaziabad,2019,Crimes Against Women,2929,Existing dataset
+Ghaziabad,2019,Cybercrime,1533,Existing dataset
+Ghaziabad,2019,Economic Offences,2274,Existing dataset
+Ghaziabad,2019,IPC Crimes,20112,Existing dataset
+Ghaziabad,2019,Murder,159,Existing dataset
+Ghaziabad,2019,Property Crimes,8950,Existing dataset
+Ghaziabad,2019,SLL Crimes,12986,Existing dataset
+Ghaziabad,2019,Violent Crimes,1903,Existing dataset
+Hyderabad,2019,Crimes Against Children,2083,Existing dataset
+Hyderabad,2019,Crimes Against Women,5132,Existing dataset
+Hyderabad,2019,Cybercrime,2399,Existing dataset
+Hyderabad,2019,Economic Offences,3730,Existing dataset
+Hyderabad,2019,IPC Crimes,35298,Existing dataset
+Hyderabad,2019,Murder,274,Existing dataset
+Hyderabad,2019,Property Crimes,20240,Existing dataset
+Hyderabad,2019,SLL Crimes,28899,Existing dataset
+Hyderabad,2019,Violent Crimes,3518,Existing dataset
+Indore,2019,Crimes Against Children,855,Existing dataset
+Indore,2019,Crimes Against Women,2402,Existing dataset
+Indore,2019,Cybercrime,1292,Existing dataset
+Indore,2019,Economic Offences,1826,Existing dataset
+Indore,2019,IPC Crimes,15991,Existing dataset
+Indore,2019,Murder,110,Existing dataset
+Indore,2019,Property Crimes,9294,Existing dataset
+Indore,2019,SLL Crimes,12565,Existing dataset
+Indore,2019,Violent Crimes,1436,Existing dataset
+Jaipur,2019,Crimes Against Children,1208,Existing dataset
+Jaipur,2019,Crimes Against Women,3594,Existing dataset
+Jaipur,2019,Cybercrime,1968,Existing dataset
+Jaipur,2019,Economic Offences,2639,Existing dataset
+Jaipur,2019,IPC Crimes,22109,Existing dataset
+Jaipur,2019,Murder,170,Existing dataset
+Jaipur,2019,Property Crimes,13289,Existing dataset
+Jaipur,2019,SLL Crimes,20134,Existing dataset
+Jaipur,2019,Violent Crimes,2645,Existing dataset
+Kanpur,2019,Crimes Against Children,798,Existing dataset
+Kanpur,2019,Crimes Against Women,3285,Existing dataset
+Kanpur,2019,Cybercrime,1254,Existing dataset
+Kanpur,2019,Economic Offences,1914,Existing dataset
+Kanpur,2019,IPC Crimes,19390,Existing dataset
+Kanpur,2019,Murder,135,Existing dataset
+Kanpur,2019,Property Crimes,10520,Existing dataset
+Kanpur,2019,SLL Crimes,15296,Existing dataset
+Kanpur,2019,Violent Crimes,1495,Existing dataset
+Kochi,2019,Crimes Against Children,706,Existing dataset
+Kochi,2019,Crimes Against Women,2288,Existing dataset
+Kochi,2019,Cybercrime,1031,Existing dataset
+Kochi,2019,Economic Offences,1716,Existing dataset
+Kochi,2019,IPC Crimes,13056,Existing dataset
+Kochi,2019,Murder,95,Existing dataset
+Kochi,2019,Property Crimes,5972,Existing dataset
+Kochi,2019,SLL Crimes,8509,Existing dataset
+Kochi,2019,Violent Crimes,1389,Existing dataset
+Kolkata,2019,Crimes Against Children,1851,Existing dataset
+Kolkata,2019,Crimes Against Women,7355,Existing dataset
+Kolkata,2019,Cybercrime,2760,Existing dataset
+Kolkata,2019,Economic Offences,4128,Existing dataset
+Kolkata,2019,IPC Crimes,39622,Existing dataset
+Kolkata,2019,Murder,293,Existing dataset
+Kolkata,2019,Property Crimes,21819,Existing dataset
+Kolkata,2019,SLL Crimes,29069,Existing dataset
+Kolkata,2019,Violent Crimes,4271,Existing dataset
+Kozhikode,2019,Crimes Against Children,386,Existing dataset
+Kozhikode,2019,Crimes Against Women,1352,Existing dataset
+Kozhikode,2019,Cybercrime,621,Existing dataset
+Kozhikode,2019,Economic Offences,1049,Existing dataset
+Kozhikode,2019,IPC Crimes,8609,Existing dataset
+Kozhikode,2019,Murder,66,Existing dataset
+Kozhikode,2019,Property Crimes,3790,Existing dataset
+Kozhikode,2019,SLL Crimes,5476,Existing dataset
+Kozhikode,2019,Violent Crimes,804,Existing dataset
+Lucknow,2019,Crimes Against Children,1126,Existing dataset
+Lucknow,2019,Crimes Against Women,3654,Existing dataset
+Lucknow,2019,Cybercrime,1506,Existing dataset
+Lucknow,2019,Economic Offences,2609,Existing dataset
+Lucknow,2019,IPC Crimes,20594,Existing dataset
+Lucknow,2019,Murder,151,Existing dataset
+Lucknow,2019,Property Crimes,9205,Existing dataset
+Lucknow,2019,SLL Crimes,15872,Existing dataset
+Lucknow,2019,Violent Crimes,1981,Existing dataset
+Mumbai,2019,Crimes Against Children,3373,Existing dataset
+Mumbai,2019,Crimes Against Women,11660,Existing dataset
+Mumbai,2019,Cybercrime,5493,Existing dataset
+Mumbai,2019,Economic Offences,7673,Existing dataset
+Mumbai,2019,IPC Crimes,55812,Existing dataset
+Mumbai,2019,Murder,435,Existing dataset
+Mumbai,2019,Property Crimes,37104,Existing dataset
+Mumbai,2019,SLL Crimes,44340,Existing dataset
+Mumbai,2019,Violent Crimes,5322,Existing dataset
+Nagpur,2019,Crimes Against Children,838,Existing dataset
+Nagpur,2019,Crimes Against Women,2593,Existing dataset
+Nagpur,2019,Cybercrime,1025,Existing dataset
+Nagpur,2019,Economic Offences,1558,Existing dataset
+Nagpur,2019,IPC Crimes,12366,Existing dataset
+Nagpur,2019,Murder,125,Existing dataset
+Nagpur,2019,Property Crimes,8153,Existing dataset
+Nagpur,2019,SLL Crimes,12175,Existing dataset
+Nagpur,2019,Violent Crimes,1323,Existing dataset
+Patna,2019,Crimes Against Children,845,Existing dataset
+Patna,2019,Crimes Against Women,2097,Existing dataset
+Patna,2019,Cybercrime,1246,Existing dataset
+Patna,2019,Economic Offences,1925,Existing dataset
+Patna,2019,IPC Crimes,15348,Existing dataset
+Patna,2019,Murder,109,Existing dataset
+Patna,2019,Property Crimes,7759,Existing dataset
+Patna,2019,SLL Crimes,12517,Existing dataset
+Patna,2019,Violent Crimes,1565,Existing dataset
+Pune,2019,Crimes Against Children,1633,Existing dataset
+Pune,2019,Crimes Against Women,5284,Existing dataset
+Pune,2019,Cybercrime,2491,Existing dataset
+Pune,2019,Economic Offences,3683,Existing dataset
+Pune,2019,IPC Crimes,26115,Existing dataset
+Pune,2019,Murder,240,Existing dataset
+Pune,2019,Property Crimes,14222,Existing dataset
+Pune,2019,SLL Crimes,24400,Existing dataset
+Pune,2019,Violent Crimes,2407,Existing dataset
+Surat,2019,Crimes Against Children,1275,Existing dataset
+Surat,2019,Crimes Against Women,3336,Existing dataset
+Surat,2019,Cybercrime,1726,Existing dataset
+Surat,2019,Economic Offences,2467,Existing dataset
+Surat,2019,IPC Crimes,23775,Existing dataset
+Surat,2019,Murder,194,Existing dataset
+Surat,2019,Property Crimes,12901,Existing dataset
+Surat,2019,SLL Crimes,16044,Existing dataset
+Surat,2019,Violent Crimes,1927,Existing dataset
+Ahmedabad,2020,Crimes Against Children,1970,Existing dataset
+Ahmedabad,2020,Crimes Against Women,5990,Existing dataset
+Ahmedabad,2020,Cybercrime,2420,Existing dataset
+Ahmedabad,2020,Economic Offences,4053,Existing dataset
+Ahmedabad,2020,IPC Crimes,31424,Existing dataset
+Ahmedabad,2020,Murder,235,Existing dataset
+Ahmedabad,2020,Property Crimes,16389,Existing dataset
+Ahmedabad,2020,SLL Crimes,29661,Existing dataset
+Ahmedabad,2020,Violent Crimes,2777,Existing dataset
+Bengaluru,2020,Crimes Against Children,2732,Existing dataset
+Bengaluru,2020,Crimes Against Women,10783,Existing dataset
+Bengaluru,2020,Cybercrime,5165,Existing dataset
+Bengaluru,2020,Economic Offences,6325,Existing dataset
+Bengaluru,2020,IPC Crimes,50038,Existing dataset
+Bengaluru,2020,Murder,513,Existing dataset
+Bengaluru,2020,Property Crimes,26750,Existing dataset
+Bengaluru,2020,SLL Crimes,44469,Existing dataset
+Bengaluru,2020,Violent Crimes,5731,Existing dataset
+Chennai,2020,Crimes Against Children,2085,Existing dataset
+Chennai,2020,Crimes Against Women,6773,Existing dataset
+Chennai,2020,Cybercrime,3314,Existing dataset
+Chennai,2020,Economic Offences,4502,Existing dataset
+Chennai,2020,IPC Crimes,43036,Existing dataset
+Chennai,2020,Murder,305,Existing dataset
+Chennai,2020,Property Crimes,22288,Existing dataset
+Chennai,2020,SLL Crimes,27556,Existing dataset
+Chennai,2020,Violent Crimes,4327,Existing dataset
+Coimbatore,2020,Crimes Against Children,544,Existing dataset
+Coimbatore,2020,Crimes Against Women,1737,Existing dataset
+Coimbatore,2020,Cybercrime,745,Existing dataset
+Coimbatore,2020,Economic Offences,1015,Existing dataset
+Coimbatore,2020,IPC Crimes,10198,Existing dataset
+Coimbatore,2020,Murder,78,Existing dataset
+Coimbatore,2020,Property Crimes,5525,Existing dataset
+Coimbatore,2020,SLL Crimes,7379,Existing dataset
+Coimbatore,2020,Violent Crimes,1096,Existing dataset
+Delhi,2020,Crimes Against Children,6516,Existing dataset
+Delhi,2020,Crimes Against Women,20306,Existing dataset
+Delhi,2020,Cybercrime,10083,Existing dataset
+Delhi,2020,Economic Offences,15096,Existing dataset
+Delhi,2020,IPC Crimes,121655,Existing dataset
+Delhi,2020,Murder,1145,Existing dataset
+Delhi,2020,Property Crimes,73676,Existing dataset
+Delhi,2020,SLL Crimes,92087,Existing dataset
+Delhi,2020,Violent Crimes,12236,Existing dataset
+Ghaziabad,2020,Crimes Against Children,1072,Existing dataset
+Ghaziabad,2020,Crimes Against Women,3631,Existing dataset
+Ghaziabad,2020,Cybercrime,1462,Existing dataset
+Ghaziabad,2020,Economic Offences,2366,Existing dataset
+Ghaziabad,2020,IPC Crimes,16526,Existing dataset
+Ghaziabad,2020,Murder,176,Existing dataset
+Ghaziabad,2020,Property Crimes,10919,Existing dataset
+Ghaziabad,2020,SLL Crimes,14557,Existing dataset
+Ghaziabad,2020,Violent Crimes,1897,Existing dataset
+Hyderabad,2020,Crimes Against Children,1867,Existing dataset
+Hyderabad,2020,Crimes Against Women,5877,Existing dataset
+Hyderabad,2020,Cybercrime,2606,Existing dataset
+Hyderabad,2020,Economic Offences,4242,Existing dataset
+Hyderabad,2020,IPC Crimes,39929,Existing dataset
+Hyderabad,2020,Murder,291,Existing dataset
+Hyderabad,2020,Property Crimes,19890,Existing dataset
+Hyderabad,2020,SLL Crimes,31044,Existing dataset
+Hyderabad,2020,Violent Crimes,3489,Existing dataset
+Indore,2020,Crimes Against Children,821,Existing dataset
+Indore,2020,Crimes Against Women,2807,Existing dataset
+Indore,2020,Cybercrime,1419,Existing dataset
+Indore,2020,Economic Offences,2090,Existing dataset
+Indore,2020,IPC Crimes,17039,Existing dataset
+Indore,2020,Murder,113,Existing dataset
+Indore,2020,Property Crimes,8680,Existing dataset
+Indore,2020,SLL Crimes,11889,Existing dataset
+Indore,2020,Violent Crimes,1459,Existing dataset
+Jaipur,2020,Crimes Against Children,1431,Existing dataset
+Jaipur,2020,Crimes Against Women,4019,Existing dataset
+Jaipur,2020,Cybercrime,1694,Existing dataset
+Jaipur,2020,Economic Offences,2841,Existing dataset
+Jaipur,2020,IPC Crimes,25245,Existing dataset
+Jaipur,2020,Murder,166,Existing dataset
+Jaipur,2020,Property Crimes,11967,Existing dataset
+Jaipur,2020,SLL Crimes,17657,Existing dataset
+Jaipur,2020,Violent Crimes,2210,Existing dataset
+Kanpur,2020,Crimes Against Children,809,Existing dataset
+Kanpur,2020,Crimes Against Women,3109,Existing dataset
+Kanpur,2020,Cybercrime,1532,Existing dataset
+Kanpur,2020,Economic Offences,2311,Existing dataset
+Kanpur,2020,IPC Crimes,15716,Existing dataset
+Kanpur,2020,Murder,142,Existing dataset
+Kanpur,2020,Property Crimes,8774,Existing dataset
+Kanpur,2020,SLL Crimes,13935,Existing dataset
+Kanpur,2020,Violent Crimes,1886,Existing dataset
+Kochi,2020,Crimes Against Children,639,Existing dataset
+Kochi,2020,Crimes Against Women,1868,Existing dataset
+Kochi,2020,Cybercrime,1145,Existing dataset
+Kochi,2020,Economic Offences,1534,Existing dataset
+Kochi,2020,IPC Crimes,14131,Existing dataset
+Kochi,2020,Murder,117,Existing dataset
+Kochi,2020,Property Crimes,6949,Existing dataset
+Kochi,2020,SLL Crimes,10889,Existing dataset
+Kochi,2020,Violent Crimes,1169,Existing dataset
+Kolkata,2020,Crimes Against Children,2232,Existing dataset
+Kolkata,2020,Crimes Against Women,7542,Existing dataset
+Kolkata,2020,Cybercrime,3453,Existing dataset
+Kolkata,2020,Economic Offences,4866,Existing dataset
+Kolkata,2020,IPC Crimes,44516,Existing dataset
+Kolkata,2020,Murder,333,Existing dataset
+Kolkata,2020,Property Crimes,24516,Existing dataset
+Kolkata,2020,SLL Crimes,32865,Existing dataset
+Kolkata,2020,Violent Crimes,4642,Existing dataset
+Kozhikode,2020,Crimes Against Children,399,Existing dataset
+Kozhikode,2020,Crimes Against Women,1252,Existing dataset
+Kozhikode,2020,Cybercrime,674,Existing dataset
+Kozhikode,2020,Economic Offences,1049,Existing dataset
+Kozhikode,2020,IPC Crimes,8151,Existing dataset
+Kozhikode,2020,Murder,69,Existing dataset
+Kozhikode,2020,Property Crimes,4287,Existing dataset
+Kozhikode,2020,SLL Crimes,6726,Existing dataset
+Kozhikode,2020,Violent Crimes,906,Existing dataset
+Lucknow,2020,Crimes Against Children,1062,Existing dataset
+Lucknow,2020,Crimes Against Women,3269,Existing dataset
+Lucknow,2020,Cybercrime,1705,Existing dataset
+Lucknow,2020,Economic Offences,2253,Existing dataset
+Lucknow,2020,IPC Crimes,19362,Existing dataset
+Lucknow,2020,Murder,147,Existing dataset
+Lucknow,2020,Property Crimes,10509,Existing dataset
+Lucknow,2020,SLL Crimes,17828,Existing dataset
+Lucknow,2020,Violent Crimes,1963,Existing dataset
+Mumbai,2020,Crimes Against Children,3368,Existing dataset
+Mumbai,2020,Crimes Against Women,10938,Existing dataset
+Mumbai,2020,Cybercrime,4728,Existing dataset
+Mumbai,2020,Economic Offences,7589,Existing dataset
+Mumbai,2020,IPC Crimes,72670,Existing dataset
+Mumbai,2020,Murder,450,Existing dataset
+Mumbai,2020,Property Crimes,33601,Existing dataset
+Mumbai,2020,SLL Crimes,53147,Existing dataset
+Mumbai,2020,Violent Crimes,6881,Existing dataset
+Nagpur,2020,Crimes Against Children,662,Existing dataset
+Nagpur,2020,Crimes Against Women,2342,Existing dataset
+Nagpur,2020,Cybercrime,1114,Existing dataset
+Nagpur,2020,Economic Offences,1882,Existing dataset
+Nagpur,2020,IPC Crimes,16125,Existing dataset
+Nagpur,2020,Murder,129,Existing dataset
+Nagpur,2020,Property Crimes,8395,Existing dataset
+Nagpur,2020,SLL Crimes,13250,Existing dataset
+Nagpur,2020,Violent Crimes,1543,Existing dataset
+Patna,2020,Crimes Against Children,712,Existing dataset
+Patna,2020,Crimes Against Women,2505,Existing dataset
+Patna,2020,Cybercrime,1068,Existing dataset
+Patna,2020,Economic Offences,1715,Existing dataset
+Patna,2020,IPC Crimes,12519,Existing dataset
+Patna,2020,Murder,125,Existing dataset
+Patna,2020,Property Crimes,7883,Existing dataset
+Patna,2020,SLL Crimes,11090,Existing dataset
+Patna,2020,Violent Crimes,1422,Existing dataset
+Pune,2020,Crimes Against Children,1381,Existing dataset
+Pune,2020,Crimes Against Women,4812,Existing dataset
+Pune,2020,Cybercrime,2418,Existing dataset
+Pune,2020,Economic Offences,3002,Existing dataset
+Pune,2020,IPC Crimes,28232,Existing dataset
+Pune,2020,Murder,226,Existing dataset
+Pune,2020,Property Crimes,13989,Existing dataset
+Pune,2020,SLL Crimes,23778,Existing dataset
+Pune,2020,Violent Crimes,3072,Existing dataset
+Surat,2020,Crimes Against Children,1046,Existing dataset
+Surat,2020,Crimes Against Women,3736,Existing dataset
+Surat,2020,Cybercrime,1748,Existing dataset
+Surat,2020,Economic Offences,2486,Existing dataset
+Surat,2020,IPC Crimes,21501,Existing dataset
+Surat,2020,Murder,189,Existing dataset
+Surat,2020,Property Crimes,10774,Existing dataset
+Surat,2020,SLL Crimes,19565,Existing dataset
+Surat,2020,Violent Crimes,1946,Existing dataset
+Ahmedabad,2021,Crimes Against Children,1567,Existing dataset
+Ahmedabad,2021,Crimes Against Women,5183,Existing dataset
+Ahmedabad,2021,Cybercrime,2300,Existing dataset
+Ahmedabad,2021,Economic Offences,4079,Existing dataset
+Ahmedabad,2021,IPC Crimes,38639,Existing dataset
+Ahmedabad,2021,Murder,289,Existing dataset
+Ahmedabad,2021,Property Crimes,19704,Existing dataset
+Ahmedabad,2021,SLL Crimes,25670,Existing dataset
+Ahmedabad,2021,Violent Crimes,3238,Existing dataset
+Bengaluru,2021,Crimes Against Children,3558,Existing dataset
+Bengaluru,2021,Crimes Against Women,4100,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2021,Cyber Crime,4200,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2021,Cybercrime,4279,Existing dataset
+Bengaluru,2021,Economic Offences,6040,Existing dataset
+Bengaluru,2021,IPC Crimes,52668,Existing dataset
+Bengaluru,2021,Murder,180,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2021,Property Crimes,32787,Existing dataset
+Bengaluru,2021,Robbery,620,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2021,SLL Crimes,41765,Existing dataset
+Bengaluru,2021,Theft,9200,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2021,Violent Crimes,6144,Existing dataset
+Chennai,2021,Crimes Against Children,2419,Existing dataset
+Chennai,2021,Crimes Against Women,7418,Existing dataset
+Chennai,2021,Cybercrime,3025,Existing dataset
+Chennai,2021,Economic Offences,5202,Existing dataset
+Chennai,2021,IPC Crimes,45123,Existing dataset
+Chennai,2021,Murder,342,Existing dataset
+Chennai,2021,Property Crimes,20504,Existing dataset
+Chennai,2021,SLL Crimes,29714,Existing dataset
+Chennai,2021,Violent Crimes,4413,Existing dataset
+Coimbatore,2021,Crimes Against Children,507,Existing dataset
+Coimbatore,2021,Crimes Against Women,1440,Existing dataset
+Coimbatore,2021,Cybercrime,849,Existing dataset
+Coimbatore,2021,Economic Offences,1375,Existing dataset
+Coimbatore,2021,IPC Crimes,9767,Existing dataset
+Coimbatore,2021,Murder,91,Existing dataset
+Coimbatore,2021,Property Crimes,4743,Existing dataset
+Coimbatore,2021,SLL Crimes,8584,Existing dataset
+Coimbatore,2021,Violent Crimes,1104,Existing dataset
+Delhi,2021,Crimes Against Children,7753,Existing dataset
+Delhi,2021,Crimes Against Women,11200,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2021,Cyber Crime,5200,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2021,Cybercrime,11881,Existing dataset
+Delhi,2021,Economic Offences,16613,Existing dataset
+Delhi,2021,IPC Crimes,119120,Existing dataset
+Delhi,2021,Murder,480,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2021,Property Crimes,74416,Existing dataset
+Delhi,2021,Robbery,1250,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2021,SLL Crimes,123126,Existing dataset
+Delhi,2021,Theft,16800,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2021,Violent Crimes,11730,Existing dataset
+Ghaziabad,2021,Crimes Against Children,1077,Existing dataset
+Ghaziabad,2021,Crimes Against Women,3229,Existing dataset
+Ghaziabad,2021,Cybercrime,1535,Existing dataset
+Ghaziabad,2021,Economic Offences,2672,Existing dataset
+Ghaziabad,2021,IPC Crimes,22109,Existing dataset
+Ghaziabad,2021,Murder,153,Existing dataset
+Ghaziabad,2021,Property Crimes,10520,Existing dataset
+Ghaziabad,2021,SLL Crimes,14219,Existing dataset
+Ghaziabad,2021,Violent Crimes,2186,Existing dataset
+Hyderabad,2021,Crimes Against Children,1933,Existing dataset
+Hyderabad,2021,Crimes Against Women,6543,Existing dataset
+Hyderabad,2021,Cybercrime,3164,Existing dataset
+Hyderabad,2021,Economic Offences,5054,Existing dataset
+Hyderabad,2021,IPC Crimes,34410,Existing dataset
+Hyderabad,2021,Murder,307,Existing dataset
+Hyderabad,2021,Property Crimes,21655,Existing dataset
+Hyderabad,2021,SLL Crimes,32301,Existing dataset
+Hyderabad,2021,Violent Crimes,4206,Existing dataset
+Indore,2021,Crimes Against Children,833,Existing dataset
+Indore,2021,Crimes Against Women,2994,Existing dataset
+Indore,2021,Cybercrime,1485,Existing dataset
+Indore,2021,Economic Offences,2216,Existing dataset
+Indore,2021,IPC Crimes,14716,Existing dataset
+Indore,2021,Murder,133,Existing dataset
+Indore,2021,Property Crimes,8786,Existing dataset
+Indore,2021,SLL Crimes,14978,Existing dataset
+Indore,2021,Violent Crimes,1699,Existing dataset
+Jaipur,2021,Crimes Against Children,1153,Existing dataset
+Jaipur,2021,Crimes Against Women,4047,Existing dataset
+Jaipur,2021,Cybercrime,2228,Existing dataset
+Jaipur,2021,Economic Offences,2735,Existing dataset
+Jaipur,2021,IPC Crimes,23023,Existing dataset
+Jaipur,2021,Murder,199,Existing dataset
+Jaipur,2021,Property Crimes,13884,Existing dataset
+Jaipur,2021,SLL Crimes,21961,Existing dataset
+Jaipur,2021,Violent Crimes,2326,Existing dataset
+Kanpur,2021,Crimes Against Children,840,Existing dataset
+Kanpur,2021,Crimes Against Women,2873,Existing dataset
+Kanpur,2021,Cybercrime,1677,Existing dataset
+Kanpur,2021,Economic Offences,1941,Existing dataset
+Kanpur,2021,IPC Crimes,19700,Existing dataset
+Kanpur,2021,Murder,164,Existing dataset
+Kanpur,2021,Property Crimes,10450,Existing dataset
+Kanpur,2021,SLL Crimes,14733,Existing dataset
+Kanpur,2021,Violent Crimes,1759,Existing dataset
+Kochi,2021,Crimes Against Children,779,Existing dataset
+Kochi,2021,Crimes Against Women,2233,Existing dataset
+Kochi,2021,Cybercrime,943,Existing dataset
+Kochi,2021,Economic Offences,1478,Existing dataset
+Kochi,2021,IPC Crimes,14213,Existing dataset
+Kochi,2021,Murder,113,Existing dataset
+Kochi,2021,Property Crimes,7481,Existing dataset
+Kochi,2021,SLL Crimes,10126,Existing dataset
+Kochi,2021,Violent Crimes,1448,Existing dataset
+Kolkata,2021,Crimes Against Children,2405,Existing dataset
+Kolkata,2021,Crimes Against Women,6843,Existing dataset
+Kolkata,2021,Cybercrime,3189,Existing dataset
+Kolkata,2021,Economic Offences,5346,Existing dataset
+Kolkata,2021,IPC Crimes,39113,Existing dataset
+Kolkata,2021,Murder,333,Existing dataset
+Kolkata,2021,Property Crimes,22607,Existing dataset
+Kolkata,2021,SLL Crimes,31094,Existing dataset
+Kolkata,2021,Violent Crimes,4302,Existing dataset
+Kozhikode,2021,Crimes Against Children,483,Existing dataset
+Kozhikode,2021,Crimes Against Women,1415,Existing dataset
+Kozhikode,2021,Cybercrime,608,Existing dataset
+Kozhikode,2021,Economic Offences,922,Existing dataset
+Kozhikode,2021,IPC Crimes,8360,Existing dataset
+Kozhikode,2021,Murder,61,Existing dataset
+Kozhikode,2021,Property Crimes,3968,Existing dataset
+Kozhikode,2021,SLL Crimes,7172,Existing dataset
+Kozhikode,2021,Violent Crimes,744,Existing dataset
+Lucknow,2021,Crimes Against Children,1057,Existing dataset
+Lucknow,2021,Crimes Against Women,3203,Existing dataset
+Lucknow,2021,Cybercrime,1604,Existing dataset
+Lucknow,2021,Economic Offences,2368,Existing dataset
+Lucknow,2021,IPC Crimes,18656,Existing dataset
+Lucknow,2021,Murder,176,Existing dataset
+Lucknow,2021,Property Crimes,10889,Existing dataset
+Lucknow,2021,SLL Crimes,17650,Existing dataset
+Lucknow,2021,Violent Crimes,2496,Existing dataset
+Mumbai,2021,Crimes Against Children,3182,Existing dataset
+Mumbai,2021,Crimes Against Women,3600,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2021,Cyber Crime,3900,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2021,Cybercrime,5970,Existing dataset
+Mumbai,2021,Economic Offences,8041,Existing dataset
+Mumbai,2021,IPC Crimes,74714,Existing dataset
+Mumbai,2021,Murder,145,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2021,Property Crimes,36413,Existing dataset
+Mumbai,2021,Robbery,710,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2021,SLL Crimes,54954,Existing dataset
+Mumbai,2021,Theft,11200,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2021,Violent Crimes,6265,Existing dataset
+Nagpur,2021,Crimes Against Children,913,Existing dataset
+Nagpur,2021,Crimes Against Women,2180,Existing dataset
+Nagpur,2021,Cybercrime,1201,Existing dataset
+Nagpur,2021,Economic Offences,1989,Existing dataset
+Nagpur,2021,IPC Crimes,14669,Existing dataset
+Nagpur,2021,Murder,118,Existing dataset
+Nagpur,2021,Property Crimes,7300,Existing dataset
+Nagpur,2021,SLL Crimes,10550,Existing dataset
+Nagpur,2021,Violent Crimes,1498,Existing dataset
+Patna,2021,Crimes Against Children,758,Existing dataset
+Patna,2021,Crimes Against Women,2567,Existing dataset
+Patna,2021,Cybercrime,1388,Existing dataset
+Patna,2021,Economic Offences,1606,Existing dataset
+Patna,2021,IPC Crimes,16319,Existing dataset
+Patna,2021,Murder,104,Existing dataset
+Patna,2021,Property Crimes,7215,Existing dataset
+Patna,2021,SLL Crimes,12481,Existing dataset
+Patna,2021,Violent Crimes,1570,Existing dataset
+Pune,2021,Crimes Against Children,1585,Existing dataset
+Pune,2021,Crimes Against Women,4965,Existing dataset
+Pune,2021,Cybercrime,2680,Existing dataset
+Pune,2021,Economic Offences,4162,Existing dataset
+Pune,2021,IPC Crimes,28474,Existing dataset
+Pune,2021,Murder,222,Existing dataset
+Pune,2021,Property Crimes,16237,Existing dataset
+Pune,2021,SLL Crimes,25070,Existing dataset
+Pune,2021,Violent Crimes,3287,Existing dataset
+Surat,2021,Crimes Against Children,1145,Existing dataset
+Surat,2021,Crimes Against Women,3576,Existing dataset
+Surat,2021,Cybercrime,1972,Existing dataset
+Surat,2021,Economic Offences,2532,Existing dataset
+Surat,2021,IPC Crimes,21218,Existing dataset
+Surat,2021,Murder,201,Existing dataset
+Surat,2021,Property Crimes,14228,Existing dataset
+Surat,2021,SLL Crimes,16417,Existing dataset
+Surat,2021,Violent Crimes,2429,Existing dataset
+Ahmedabad,2022,Crimes Against Children,1706,Existing dataset
+Ahmedabad,2022,Crimes Against Women,5436,Existing dataset
+Ahmedabad,2022,Cybercrime,2956,Existing dataset
+Ahmedabad,2022,Economic Offences,4430,Existing dataset
+Ahmedabad,2022,IPC Crimes,34320,Existing dataset
+Ahmedabad,2022,Murder,274,Existing dataset
+Ahmedabad,2022,Property Crimes,19082,Existing dataset
+Ahmedabad,2022,SLL Crimes,29405,Existing dataset
+Ahmedabad,2022,Violent Crimes,2960,Existing dataset
+Bengaluru,2022,Crimes Against Children,3670,Existing dataset
+Bengaluru,2022,Crimes Against Women,4450,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2022,Cyber Crime,5100,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2022,Cybercrime,4762,Existing dataset
+Bengaluru,2022,Economic Offences,7405,Existing dataset
+Bengaluru,2022,IPC Crimes,63597,Existing dataset
+Bengaluru,2022,Murder,172,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2022,Property Crimes,33698,Existing dataset
+Bengaluru,2022,Robbery,590,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2022,SLL Crimes,54689,Existing dataset
+Bengaluru,2022,Theft,9800,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2022,Violent Crimes,6864,Existing dataset
+Chennai,2022,Crimes Against Children,2493,Existing dataset
+Chennai,2022,Crimes Against Women,6831,Existing dataset
+Chennai,2022,Cybercrime,3552,Existing dataset
+Chennai,2022,Economic Offences,4888,Existing dataset
+Chennai,2022,IPC Crimes,38597,Existing dataset
+Chennai,2022,Murder,303,Existing dataset
+Chennai,2022,Property Crimes,20874,Existing dataset
+Chennai,2022,SLL Crimes,36769,Existing dataset
+Chennai,2022,Violent Crimes,4776,Existing dataset
+Coimbatore,2022,Crimes Against Children,486,Existing dataset
+Coimbatore,2022,Crimes Against Women,1736,Existing dataset
+Coimbatore,2022,Cybercrime,719,Existing dataset
+Coimbatore,2022,Economic Offences,1227,Existing dataset
+Coimbatore,2022,IPC Crimes,9883,Existing dataset
+Coimbatore,2022,Murder,94,Existing dataset
+Coimbatore,2022,Property Crimes,5568,Existing dataset
+Coimbatore,2022,SLL Crimes,7726,Existing dataset
+Coimbatore,2022,Violent Crimes,1106,Existing dataset
+Delhi,2022,Crimes Against Children,8427,Existing dataset
+Delhi,2022,Crimes Against Women,11900,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2022,Cyber Crime,6100,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2022,Cybercrime,12804,Existing dataset
+Delhi,2022,Economic Offences,17567,Existing dataset
+Delhi,2022,IPC Crimes,129574,Existing dataset
+Delhi,2022,Murder,455,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2022,Property Crimes,81722,Existing dataset
+Delhi,2022,Robbery,1190,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2022,SLL Crimes,96000,Existing dataset
+Delhi,2022,Theft,17400,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2022,Violent Crimes,12213,Existing dataset
+Ghaziabad,2022,Crimes Against Children,1007,Existing dataset
+Ghaziabad,2022,Crimes Against Women,3914,Existing dataset
+Ghaziabad,2022,Cybercrime,1713,Existing dataset
+Ghaziabad,2022,Economic Offences,2606,Existing dataset
+Ghaziabad,2022,IPC Crimes,20828,Existing dataset
+Ghaziabad,2022,Murder,165,Existing dataset
+Ghaziabad,2022,Property Crimes,11642,Existing dataset
+Ghaziabad,2022,SLL Crimes,14655,Existing dataset
+Ghaziabad,2022,Violent Crimes,2248,Existing dataset
+Hyderabad,2022,Crimes Against Children,1937,Existing dataset
+Hyderabad,2022,Crimes Against Women,7064,Existing dataset
+Hyderabad,2022,Cybercrime,3240,Existing dataset
+Hyderabad,2022,Economic Offences,4301,Existing dataset
+Hyderabad,2022,IPC Crimes,43392,Existing dataset
+Hyderabad,2022,Murder,290,Existing dataset
+Hyderabad,2022,Property Crimes,21458,Existing dataset
+Hyderabad,2022,SLL Crimes,33504,Existing dataset
+Hyderabad,2022,Violent Crimes,3653,Existing dataset
+Indore,2022,Crimes Against Children,1058,Existing dataset
+Indore,2022,Crimes Against Women,2746,Existing dataset
+Indore,2022,Cybercrime,1351,Existing dataset
+Indore,2022,Economic Offences,2097,Existing dataset
+Indore,2022,IPC Crimes,19947,Existing dataset
+Indore,2022,Murder,137,Existing dataset
+Indore,2022,Property Crimes,8763,Existing dataset
+Indore,2022,SLL Crimes,14578,Existing dataset
+Indore,2022,Violent Crimes,1766,Existing dataset
+Jaipur,2022,Crimes Against Children,1499,Existing dataset
+Jaipur,2022,Crimes Against Women,4169,Existing dataset
+Jaipur,2022,Cybercrime,2166,Existing dataset
+Jaipur,2022,Economic Offences,3376,Existing dataset
+Jaipur,2022,IPC Crimes,23778,Existing dataset
+Jaipur,2022,Murder,203,Existing dataset
+Jaipur,2022,Property Crimes,12615,Existing dataset
+Jaipur,2022,SLL Crimes,21188,Existing dataset
+Jaipur,2022,Violent Crimes,2643,Existing dataset
+Kanpur,2022,Crimes Against Children,1165,Existing dataset
+Kanpur,2022,Crimes Against Women,2827,Existing dataset
+Kanpur,2022,Cybercrime,1581,Existing dataset
+Kanpur,2022,Economic Offences,2117,Existing dataset
+Kanpur,2022,IPC Crimes,17178,Existing dataset
+Kanpur,2022,Murder,150,Existing dataset
+Kanpur,2022,Property Crimes,10815,Existing dataset
+Kanpur,2022,SLL Crimes,15545,Existing dataset
+Kanpur,2022,Violent Crimes,2159,Existing dataset
+Kochi,2022,Crimes Against Children,733,Existing dataset
+Kochi,2022,Crimes Against Women,2607,Existing dataset
+Kochi,2022,Cybercrime,985,Existing dataset
+Kochi,2022,Economic Offences,1836,Existing dataset
+Kochi,2022,IPC Crimes,13913,Existing dataset
+Kochi,2022,Murder,97,Existing dataset
+Kochi,2022,Property Crimes,8520,Existing dataset
+Kochi,2022,SLL Crimes,11859,Existing dataset
+Kochi,2022,Violent Crimes,1413,Existing dataset
+Kolkata,2022,Crimes Against Children,2141,Existing dataset
+Kolkata,2022,Crimes Against Women,8294,Existing dataset
+Kolkata,2022,Cybercrime,3533,Existing dataset
+Kolkata,2022,Economic Offences,5037,Existing dataset
+Kolkata,2022,IPC Crimes,49005,Existing dataset
+Kolkata,2022,Murder,324,Existing dataset
+Kolkata,2022,Property Crimes,25529,Existing dataset
+Kolkata,2022,SLL Crimes,34886,Existing dataset
+Kolkata,2022,Violent Crimes,4361,Existing dataset
+Kozhikode,2022,Crimes Against Children,452,Existing dataset
+Kozhikode,2022,Crimes Against Women,1576,Existing dataset
+Kozhikode,2022,Cybercrime,786,Existing dataset
+Kozhikode,2022,Economic Offences,1046,Existing dataset
+Kozhikode,2022,IPC Crimes,9536,Existing dataset
+Kozhikode,2022,Murder,77,Existing dataset
+Kozhikode,2022,Property Crimes,4328,Existing dataset
+Kozhikode,2022,SLL Crimes,6506,Existing dataset
+Kozhikode,2022,Violent Crimes,969,Existing dataset
+Lucknow,2022,Crimes Against Children,1079,Existing dataset
+Lucknow,2022,Crimes Against Women,3758,Existing dataset
+Lucknow,2022,Cybercrime,1830,Existing dataset
+Lucknow,2022,Economic Offences,2588,Existing dataset
+Lucknow,2022,IPC Crimes,22972,Existing dataset
+Lucknow,2022,Murder,185,Existing dataset
+Lucknow,2022,Property Crimes,13869,Existing dataset
+Lucknow,2022,SLL Crimes,18331,Existing dataset
+Lucknow,2022,Violent Crimes,2125,Existing dataset
+Mumbai,2022,Crimes Against Children,3791,Existing dataset
+Mumbai,2022,Crimes Against Women,3900,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2022,Cyber Crime,4700,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2022,Cybercrime,5122,Existing dataset
+Mumbai,2022,Economic Offences,9042,Existing dataset
+Mumbai,2022,IPC Crimes,60071,Existing dataset
+Mumbai,2022,Murder,138,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2022,Property Crimes,33652,Existing dataset
+Mumbai,2022,Robbery,680,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2022,SLL Crimes,59767,Existing dataset
+Mumbai,2022,Theft,11800,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2022,Violent Crimes,6866,Existing dataset
+Nagpur,2022,Crimes Against Children,915,Existing dataset
+Nagpur,2022,Crimes Against Women,2738,Existing dataset
+Nagpur,2022,Cybercrime,1433,Existing dataset
+Nagpur,2022,Economic Offences,1876,Existing dataset
+Nagpur,2022,IPC Crimes,13484,Existing dataset
+Nagpur,2022,Murder,136,Existing dataset
+Nagpur,2022,Property Crimes,8066,Existing dataset
+Nagpur,2022,SLL Crimes,12536,Existing dataset
+Nagpur,2022,Violent Crimes,1662,Existing dataset
+Patna,2022,Crimes Against Children,841,Existing dataset
+Patna,2022,Crimes Against Women,2563,Existing dataset
+Patna,2022,Cybercrime,1236,Existing dataset
+Patna,2022,Economic Offences,2004,Existing dataset
+Patna,2022,IPC Crimes,15237,Existing dataset
+Patna,2022,Murder,139,Existing dataset
+Patna,2022,Property Crimes,9289,Existing dataset
+Patna,2022,SLL Crimes,13109,Existing dataset
+Patna,2022,Violent Crimes,1608,Existing dataset
+Pune,2022,Crimes Against Children,1766,Existing dataset
+Pune,2022,Crimes Against Women,4967,Existing dataset
+Pune,2022,Cybercrime,2618,Existing dataset
+Pune,2022,Economic Offences,4155,Existing dataset
+Pune,2022,IPC Crimes,34630,Existing dataset
+Pune,2022,Murder,248,Existing dataset
+Pune,2022,Property Crimes,19055,Existing dataset
+Pune,2022,SLL Crimes,27757,Existing dataset
+Pune,2022,Violent Crimes,2807,Existing dataset
+Surat,2022,Crimes Against Children,1444,Existing dataset
+Surat,2022,Crimes Against Women,4375,Existing dataset
+Surat,2022,Cybercrime,1677,Existing dataset
+Surat,2022,Economic Offences,2544,Existing dataset
+Surat,2022,IPC Crimes,25318,Existing dataset
+Surat,2022,Murder,184,Existing dataset
+Surat,2022,Property Crimes,13844,Existing dataset
+Surat,2022,SLL Crimes,21948,Existing dataset
+Surat,2022,Violent Crimes,2348,Existing dataset
+Ahmedabad,2023,Crimes Against Children,1997,Existing dataset
+Ahmedabad,2023,Crimes Against Women,5277,Existing dataset
+Ahmedabad,2023,Cybercrime,3201,Existing dataset
+Ahmedabad,2023,Economic Offences,4247,Existing dataset
+Ahmedabad,2023,IPC Crimes,38095,Existing dataset
+Ahmedabad,2023,Murder,309,Existing dataset
+Ahmedabad,2023,Property Crimes,18819,Existing dataset
+Ahmedabad,2023,SLL Crimes,32285,Existing dataset
+Ahmedabad,2023,Violent Crimes,4137,Existing dataset
+Bengaluru,2023,Crimes Against Children,3002,Existing dataset
+Bengaluru,2023,Crimes Against Women,4800,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2023,Cyber Crime,6300,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2023,Cybercrime,5087,Existing dataset
+Bengaluru,2023,Economic Offences,7709,Existing dataset
+Bengaluru,2023,IPC Crimes,68528,Existing dataset
+Bengaluru,2023,Murder,165,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2023,Property Crimes,31517,Existing dataset
+Bengaluru,2023,Robbery,570,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2023,SLL Crimes,45410,Existing dataset
+Bengaluru,2023,Theft,10500,DEMO DATA — synthetic values for GUI demonstration only
+Bengaluru,2023,Violent Crimes,5441,Existing dataset
+Chennai,2023,Crimes Against Children,2697,Existing dataset
+Chennai,2023,Crimes Against Women,6916,Existing dataset
+Chennai,2023,Cybercrime,3214,Existing dataset
+Chennai,2023,Economic Offences,5337,Existing dataset
+Chennai,2023,IPC Crimes,41678,Existing dataset
+Chennai,2023,Murder,400,Existing dataset
+Chennai,2023,Property Crimes,24861,Existing dataset
+Chennai,2023,SLL Crimes,33357,Existing dataset
+Chennai,2023,Violent Crimes,3931,Existing dataset
+Coimbatore,2023,Crimes Against Children,516,Existing dataset
+Coimbatore,2023,Crimes Against Women,1895,Existing dataset
+Coimbatore,2023,Cybercrime,848,Existing dataset
+Coimbatore,2023,Economic Offences,1235,Existing dataset
+Coimbatore,2023,IPC Crimes,11083,Existing dataset
+Coimbatore,2023,Murder,94,Existing dataset
+Coimbatore,2023,Property Crimes,6453,Existing dataset
+Coimbatore,2023,SLL Crimes,9000,Existing dataset
+Coimbatore,2023,Violent Crimes,921,Existing dataset
+Delhi,2023,Crimes Against Children,7414,Existing dataset
+Delhi,2023,Crimes Against Women,12600,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2023,Cyber Crime,7600,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2023,Cybercrime,11461,Existing dataset
+Delhi,2023,Economic Offences,15917,Existing dataset
+Delhi,2023,IPC Crimes,147107,Existing dataset
+Delhi,2023,Murder,430,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2023,Property Crimes,84755,Existing dataset
+Delhi,2023,Robbery,1130,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2023,SLL Crimes,117785,Existing dataset
+Delhi,2023,Theft,18200,DEMO DATA — synthetic values for GUI demonstration only
+Delhi,2023,Violent Crimes,14073,Existing dataset
+Ghaziabad,2023,Crimes Against Children,1074,Existing dataset
+Ghaziabad,2023,Crimes Against Women,3770,Existing dataset
+Ghaziabad,2023,Cybercrime,1762,Existing dataset
+Ghaziabad,2023,Economic Offences,2736,Existing dataset
+Ghaziabad,2023,IPC Crimes,23185,Existing dataset
+Ghaziabad,2023,Murder,162,Existing dataset
+Ghaziabad,2023,Property Crimes,13171,Existing dataset
+Ghaziabad,2023,SLL Crimes,14942,Existing dataset
+Ghaziabad,2023,Violent Crimes,2479,Existing dataset
+Hyderabad,2023,Crimes Against Children,2301,Existing dataset
+Hyderabad,2023,Crimes Against Women,6176,Existing dataset
+Hyderabad,2023,Cybercrime,3269,Existing dataset
+Hyderabad,2023,Economic Offences,4541,Existing dataset
+Hyderabad,2023,IPC Crimes,41223,Existing dataset
+Hyderabad,2023,Murder,316,Existing dataset
+Hyderabad,2023,Property Crimes,23680,Existing dataset
+Hyderabad,2023,SLL Crimes,32828,Existing dataset
+Hyderabad,2023,Violent Crimes,4086,Existing dataset
+Indore,2023,Crimes Against Children,996,Existing dataset
+Indore,2023,Crimes Against Women,3304,Existing dataset
+Indore,2023,Cybercrime,1614,Existing dataset
+Indore,2023,Economic Offences,2254,Existing dataset
+Indore,2023,IPC Crimes,16968,Existing dataset
+Indore,2023,Murder,153,Existing dataset
+Indore,2023,Property Crimes,10058,Existing dataset
+Indore,2023,SLL Crimes,14144,Existing dataset
+Indore,2023,Violent Crimes,1895,Existing dataset
+Jaipur,2023,Crimes Against Children,1546,Existing dataset
+Jaipur,2023,Crimes Against Women,4223,Existing dataset
+Jaipur,2023,Cybercrime,1949,Existing dataset
+Jaipur,2023,Economic Offences,2882,Existing dataset
+Jaipur,2023,IPC Crimes,27319,Existing dataset
+Jaipur,2023,Murder,231,Existing dataset
+Jaipur,2023,Property Crimes,12629,Existing dataset
+Jaipur,2023,SLL Crimes,24655,Existing dataset
+Jaipur,2023,Violent Crimes,2764,Existing dataset
+Kanpur,2023,Crimes Against Children,1158,Existing dataset
+Kanpur,2023,Crimes Against Women,3059,Existing dataset
+Kanpur,2023,Cybercrime,1575,Existing dataset
+Kanpur,2023,Economic Offences,2594,Existing dataset
+Kanpur,2023,IPC Crimes,21264,Existing dataset
+Kanpur,2023,Murder,178,Existing dataset
+Kanpur,2023,Property Crimes,11606,Existing dataset
+Kanpur,2023,SLL Crimes,15073,Existing dataset
+Kanpur,2023,Violent Crimes,1998,Existing dataset
+Kochi,2023,Crimes Against Children,850,Existing dataset
+Kochi,2023,Crimes Against Women,2735,Existing dataset
+Kochi,2023,Cybercrime,1229,Existing dataset
+Kochi,2023,Economic Offences,1976,Existing dataset
+Kochi,2023,IPC Crimes,16418,Existing dataset
+Kochi,2023,Murder,131,Existing dataset
+Kochi,2023,Property Crimes,6852,Existing dataset
+Kochi,2023,SLL Crimes,12572,Existing dataset
+Kochi,2023,Violent Crimes,1273,Existing dataset
+Kolkata,2023,Crimes Against Children,2367,Existing dataset
+Kolkata,2023,Crimes Against Women,7582,Existing dataset
+Kolkata,2023,Cybercrime,3786,Existing dataset
+Kolkata,2023,Economic Offences,5679,Existing dataset
+Kolkata,2023,IPC Crimes,46141,Existing dataset
+Kolkata,2023,Murder,391,Existing dataset
+Kolkata,2023,Property Crimes,20500,Existing dataset
+Kolkata,2023,SLL Crimes,39482,Existing dataset
+Kolkata,2023,Violent Crimes,4318,Existing dataset
+Kozhikode,2023,Crimes Against Children,535,Existing dataset
+Kozhikode,2023,Crimes Against Women,1286,Existing dataset
+Kozhikode,2023,Cybercrime,733,Existing dataset
+Kozhikode,2023,Economic Offences,1214,Existing dataset
+Kozhikode,2023,IPC Crimes,8247,Existing dataset
+Kozhikode,2023,Murder,63,Existing dataset
+Kozhikode,2023,Property Crimes,4416,Existing dataset
+Kozhikode,2023,SLL Crimes,6256,Existing dataset
+Kozhikode,2023,Violent Crimes,1018,Existing dataset
+Lucknow,2023,Crimes Against Children,1113,Existing dataset
+Lucknow,2023,Crimes Against Women,3792,Existing dataset
+Lucknow,2023,Cybercrime,2122,Existing dataset
+Lucknow,2023,Economic Offences,2643,Existing dataset
+Lucknow,2023,IPC Crimes,23348,Existing dataset
+Lucknow,2023,Murder,210,Existing dataset
+Lucknow,2023,Property Crimes,11739,Existing dataset
+Lucknow,2023,SLL Crimes,16457,Existing dataset
+Lucknow,2023,Violent Crimes,2567,Existing dataset
+Mumbai,2023,Crimes Against Children,4120,Existing dataset
+Mumbai,2023,Crimes Against Women,4250,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2023,Cyber Crime,5900,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2023,Cybercrime,6530,Existing dataset
+Mumbai,2023,Economic Offences,8430,Existing dataset
+Mumbai,2023,IPC Crimes,77233,Existing dataset
+Mumbai,2023,Murder,132,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2023,Property Crimes,37865,Existing dataset
+Mumbai,2023,Robbery,650,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2023,SLL Crimes,51630,Existing dataset
+Mumbai,2023,Theft,12400,DEMO DATA — synthetic values for GUI demonstration only
+Mumbai,2023,Violent Crimes,8036,Existing dataset
+Nagpur,2023,Crimes Against Children,981,Existing dataset
+Nagpur,2023,Crimes Against Women,2625,Existing dataset
+Nagpur,2023,Cybercrime,1114,Existing dataset
+Nagpur,2023,Economic Offences,1868,Existing dataset
+Nagpur,2023,IPC Crimes,15924,Existing dataset
+Nagpur,2023,Murder,114,Existing dataset
+Nagpur,2023,Property Crimes,8612,Existing dataset
+Nagpur,2023,SLL Crimes,14711,Existing dataset
+Nagpur,2023,Violent Crimes,1578,Existing dataset
+Patna,2023,Crimes Against Children,987,Existing dataset
+Patna,2023,Crimes Against Women,2736,Existing dataset
+Patna,2023,Cybercrime,1241,Existing dataset
+Patna,2023,Economic Offences,1884,Existing dataset
+Patna,2023,IPC Crimes,14692,Existing dataset
+Patna,2023,Murder,114,Existing dataset
+Patna,2023,Property Crimes,9121,Existing dataset
+Patna,2023,SLL Crimes,11490,Existing dataset
+Patna,2023,Violent Crimes,1792,Existing dataset
+Pune,2023,Crimes Against Children,1778,Existing dataset
+Pune,2023,Crimes Against Women,5629,Existing dataset
+Pune,2023,Cybercrime,2219,Existing dataset
+Pune,2023,Economic Offences,4222,Existing dataset
+Pune,2023,IPC Crimes,29907,Existing dataset
+Pune,2023,Murder,255,Existing dataset
+Pune,2023,Property Crimes,18123,Existing dataset
+Pune,2023,SLL Crimes,23011,Existing dataset
+Pune,2023,Violent Crimes,3578,Existing dataset
+Surat,2023,Crimes Against Children,1229,Existing dataset
+Surat,2023,Crimes Against Women,3831,Existing dataset
+Surat,2023,Cybercrime,2239,Existing dataset
+Surat,2023,Economic Offences,2868,Existing dataset
+Surat,2023,IPC Crimes,22535,Existing dataset
+Surat,2023,Murder,175,Existing dataset
+Surat,2023,Property Crimes,14509,Existing dataset
+Surat,2023,SLL Crimes,22582,Existing dataset
+Surat,2023,Violent Crimes,2568,Existing dataset
+Ahmedabad,2024,Crimes Against Children,1835,Existing dataset
+Ahmedabad,2024,Crimes Against Women,5511,Existing dataset
+Ahmedabad,2024,Cybercrime,2685,Existing dataset
+Ahmedabad,2024,Economic Offences,4679,Existing dataset
+Ahmedabad,2024,IPC Crimes,31907,Existing dataset
+Ahmedabad,2024,Murder,329,Existing dataset
+Ahmedabad,2024,Property Crimes,17725,Existing dataset
+Ahmedabad,2024,SLL Crimes,25428,Existing dataset
+Ahmedabad,2024,Violent Crimes,3165,Existing dataset
+Bengaluru,2024,Crimes Against Children,3005,Existing dataset
+Bengaluru,2024,Crimes Against Women,9789,Existing dataset
+Bengaluru,2024,Cybercrime,5585,Existing dataset
+Bengaluru,2024,Economic Offences,7873,Existing dataset
+Bengaluru,2024,IPC Crimes,69897,Existing dataset
+Bengaluru,2024,Murder,479,Existing dataset
+Bengaluru,2024,Property Crimes,32884,Existing dataset
+Bengaluru,2024,SLL Crimes,51708,Existing dataset
+Bengaluru,2024,Violent Crimes,7076,Existing dataset
+Chennai,2024,Crimes Against Children,2811,Existing dataset
+Chennai,2024,Crimes Against Women,7758,Existing dataset
+Chennai,2024,Cybercrime,3210,Existing dataset
+Chennai,2024,Economic Offences,6054,Existing dataset
+Chennai,2024,IPC Crimes,51619,Existing dataset
+Chennai,2024,Murder,373,Existing dataset
+Chennai,2024,Property Crimes,21891,Existing dataset
+Chennai,2024,SLL Crimes,37439,Existing dataset
+Chennai,2024,Violent Crimes,5037,Existing dataset
+Coimbatore,2024,Crimes Against Children,577,Existing dataset
+Coimbatore,2024,Crimes Against Women,1848,Existing dataset
+Coimbatore,2024,Cybercrime,942,Existing dataset
+Coimbatore,2024,Economic Offences,1335,Existing dataset
+Coimbatore,2024,IPC Crimes,12531,Existing dataset
+Coimbatore,2024,Murder,101,Existing dataset
+Coimbatore,2024,Property Crimes,5167,Existing dataset
+Coimbatore,2024,SLL Crimes,7785,Existing dataset
+Coimbatore,2024,Violent Crimes,1101,Existing dataset
+Delhi,2024,Crimes Against Children,8252,Existing dataset
+Delhi,2024,Crimes Against Women,23126,Existing dataset
+Delhi,2024,Cybercrime,12076,Existing dataset
+Delhi,2024,Economic Offences,16919,Existing dataset
+Delhi,2024,IPC Crimes,170880,Existing dataset
+Delhi,2024,Murder,1229,Existing dataset
+Delhi,2024,Property Crimes,69019,Existing dataset
+Delhi,2024,SLL Crimes,120131,Existing dataset
+Delhi,2024,Violent Crimes,13008,Existing dataset
+Ghaziabad,2024,Crimes Against Children,1316,Existing dataset
+Ghaziabad,2024,Crimes Against Women,3945,Existing dataset
+Ghaziabad,2024,Cybercrime,1866,Existing dataset
+Ghaziabad,2024,Economic Offences,2894,Existing dataset
+Ghaziabad,2024,IPC Crimes,23798,Existing dataset
+Ghaziabad,2024,Murder,184,Existing dataset
+Ghaziabad,2024,Property Crimes,10472,Existing dataset
+Ghaziabad,2024,SLL Crimes,16329,Existing dataset
+Ghaziabad,2024,Violent Crimes,2201,Existing dataset
+Hyderabad,2024,Crimes Against Children,2127,Existing dataset
+Hyderabad,2024,Crimes Against Women,6724,Existing dataset
+Hyderabad,2024,Cybercrime,2875,Existing dataset
+Hyderabad,2024,Economic Offences,4802,Existing dataset
+Hyderabad,2024,IPC Crimes,42946,Existing dataset
+Hyderabad,2024,Murder,300,Existing dataset
+Hyderabad,2024,Property Crimes,20769,Existing dataset
+Hyderabad,2024,SLL Crimes,31501,Existing dataset
+Hyderabad,2024,Violent Crimes,4032,Existing dataset
+Indore,2024,Crimes Against Children,870,Existing dataset
+Indore,2024,Crimes Against Women,3408,Existing dataset
+Indore,2024,Cybercrime,1307,Existing dataset
+Indore,2024,Economic Offences,2391,Existing dataset
+Indore,2024,IPC Crimes,20339,Existing dataset
+Indore,2024,Murder,167,Existing dataset
+Indore,2024,Property Crimes,8631,Existing dataset
+Indore,2024,SLL Crimes,15131,Existing dataset
+Indore,2024,Violent Crimes,1666,Existing dataset
+Jaipur,2024,Crimes Against Children,1422,Existing dataset
+Jaipur,2024,Crimes Against Women,4123,Existing dataset
+Jaipur,2024,Cybercrime,2342,Existing dataset
+Jaipur,2024,Economic Offences,3599,Existing dataset
+Jaipur,2024,IPC Crimes,30980,Existing dataset
+Jaipur,2024,Murder,227,Existing dataset
+Jaipur,2024,Property Crimes,14119,Existing dataset
+Jaipur,2024,SLL Crimes,23800,Existing dataset
+Jaipur,2024,Violent Crimes,2862,Existing dataset
+Kanpur,2024,Crimes Against Children,997,Existing dataset
+Kanpur,2024,Crimes Against Women,3489,Existing dataset
+Kanpur,2024,Cybercrime,1713,Existing dataset
+Kanpur,2024,Economic Offences,2252,Existing dataset
+Kanpur,2024,IPC Crimes,18055,Existing dataset
+Kanpur,2024,Murder,168,Existing dataset
+Kanpur,2024,Property Crimes,10426,Existing dataset
+Kanpur,2024,SLL Crimes,18063,Existing dataset
+Kanpur,2024,Violent Crimes,2333,Existing dataset
+Kochi,2024,Crimes Against Children,875,Existing dataset
+Kochi,2024,Crimes Against Women,2708,Existing dataset
+Kochi,2024,Cybercrime,1359,Existing dataset
+Kochi,2024,Economic Offences,1956,Existing dataset
+Kochi,2024,IPC Crimes,15386,Existing dataset
+Kochi,2024,Murder,128,Existing dataset
+Kochi,2024,Property Crimes,8112,Existing dataset
+Kochi,2024,SLL Crimes,12413,Existing dataset
+Kochi,2024,Violent Crimes,1428,Existing dataset
+Kolkata,2024,Crimes Against Children,2242,Existing dataset
+Kolkata,2024,Crimes Against Women,7209,Existing dataset
+Kolkata,2024,Cybercrime,3946,Existing dataset
+Kolkata,2024,Economic Offences,5260,Existing dataset
+Kolkata,2024,IPC Crimes,44265,Existing dataset
+Kolkata,2024,Murder,419,Existing dataset
+Kolkata,2024,Property Crimes,27251,Existing dataset
+Kolkata,2024,SLL Crimes,31688,Existing dataset
+Kolkata,2024,Violent Crimes,3989,Existing dataset
+Kozhikode,2024,Crimes Against Children,515,Existing dataset
+Kozhikode,2024,Crimes Against Women,1383,Existing dataset
+Kozhikode,2024,Cybercrime,639,Existing dataset
+Kozhikode,2024,Economic Offences,1198,Existing dataset
+Kozhikode,2024,IPC Crimes,8505,Existing dataset
+Kozhikode,2024,Murder,75,Existing dataset
+Kozhikode,2024,Property Crimes,4812,Existing dataset
+Kozhikode,2024,SLL Crimes,7261,Existing dataset
+Kozhikode,2024,Violent Crimes,1033,Existing dataset
+Lucknow,2024,Crimes Against Children,1315,Existing dataset
+Lucknow,2024,Crimes Against Women,4364,Existing dataset
+Lucknow,2024,Cybercrime,1693,Existing dataset
+Lucknow,2024,Economic Offences,2512,Existing dataset
+Lucknow,2024,IPC Crimes,21694,Existing dataset
+Lucknow,2024,Murder,185,Existing dataset
+Lucknow,2024,Property Crimes,13753,Existing dataset
+Lucknow,2024,SLL Crimes,20027,Existing dataset
+Lucknow,2024,Violent Crimes,2302,Existing dataset
+Mumbai,2024,Crimes Against Children,3899,Existing dataset
+Mumbai,2024,Crimes Against Women,12346,Existing dataset
+Mumbai,2024,Cybercrime,5546,Existing dataset
+Mumbai,2024,Economic Offences,9610,Existing dataset
+Mumbai,2024,IPC Crimes,65780,Existing dataset
+Mumbai,2024,Murder,554,Existing dataset
+Mumbai,2024,Property Crimes,41607,Existing dataset
+Mumbai,2024,SLL Crimes,58268,Existing dataset
+Mumbai,2024,Violent Crimes,7828,Existing dataset
+Nagpur,2024,Crimes Against Children,771,Existing dataset
+Nagpur,2024,Crimes Against Women,2929,Existing dataset
+Nagpur,2024,Cybercrime,1297,Existing dataset
+Nagpur,2024,Economic Offences,2068,Existing dataset
+Nagpur,2024,IPC Crimes,14267,Existing dataset
+Nagpur,2024,Murder,141,Existing dataset
+Nagpur,2024,Property Crimes,8892,Existing dataset
+Nagpur,2024,SLL Crimes,12594,Existing dataset
+Nagpur,2024,Violent Crimes,1565,Existing dataset
+Patna,2024,Crimes Against Children,760,Existing dataset
+Patna,2024,Crimes Against Women,2646,Existing dataset
+Patna,2024,Cybercrime,1438,Existing dataset
+Patna,2024,Economic Offences,1813,Existing dataset
+Patna,2024,IPC Crimes,16138,Existing dataset
+Patna,2024,Murder,119,Existing dataset
+Patna,2024,Property Crimes,8273,Existing dataset
+Patna,2024,SLL Crimes,14210,Existing dataset
+Patna,2024,Violent Crimes,1528,Existing dataset
+Pune,2024,Crimes Against Children,1979,Existing dataset
+Pune,2024,Crimes Against Women,4863,Existing dataset
+Pune,2024,Cybercrime,2310,Existing dataset
+Pune,2024,Economic Offences,3437,Existing dataset
+Pune,2024,IPC Crimes,37710,Existing dataset
+Pune,2024,Murder,294,Existing dataset
+Pune,2024,Property Crimes,19496,Existing dataset
+Pune,2024,SLL Crimes,29693,Existing dataset
+Pune,2024,Violent Crimes,3348,Existing dataset
+Surat,2024,Crimes Against Children,1228,Existing dataset
+Surat,2024,Crimes Against Women,4232,Existing dataset
+Surat,2024,Cybercrime,1783,Existing dataset
+Surat,2024,Economic Offences,2960,Existing dataset
+Surat,2024,IPC Crimes,28393,Existing dataset
+Surat,2024,Murder,212,Existing dataset
+Surat,2024,Property Crimes,14760,Existing dataset
+Surat,2024,SLL Crimes,21570,Existing dataset
+Surat,2024,Violent Crimes,2663,Existing dataset
